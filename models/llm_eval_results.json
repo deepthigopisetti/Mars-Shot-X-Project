@@ -1,0 +1,26 @@
+[
+  {
+    "case_id": "EVAL-001",
+    "summary": "**Key Findings & Flags**\n* Case ID: EVAL-001\n* Total slices reviewed: 3\n* Slices flagged for potential abnormality: 2 (Slice 11 and Slice 12)\n* Model predictions: Meningioma flagged on Slice 11 (confidence: 88.0%) and Slice 12 (confidence: 93.0%)\n\n**Draft Impression**\nThe AI model suggests potential meningioma features on the flagged slices (11 and 12) with high confidence scores. This finding requires radiologist verification.\n\n**Limitations & Next Steps**\nThis is a preliminary AI draft based solely on the provided slice flags and confidence scores, and it cannot replace clinical diagnosis. The AI analysis does not include anatomical measurements, symptom correlation, or secondary imaging features. A full radiologist review of the complete MRI series is required to confirm or exclude any pathology.",
+    "llm_judge_scores": {
+      "accurate": 5,
+      "complete": 5,
+      "no_invented_findings": 5,
+      "clear": 5,
+      "cautious_wording": 5,
+      "rationale": "The summary perfectly aligns with the raw flags, includes all required metrics and limitations, avoids hallucinated data, and maintains appropriate non-diagnostic wording."
+    }
+  },
+  {
+    "case_id": "EVAL-002",
+    "summary": "**Key Findings & Flags**\n* **Case ID:** EVAL-002\n* **Total slices reviewed:** 2\n* **Flagged slices:** 0\n* **Model output:** No slices were flagged as potentially abnormal by the AI model; confidence scores and predicted categories indicate a normal review of the provided slices.\n\n**Draft Impression**\n* The AI model suggests no abnormal slice flags within the provided review set. This represents a preliminary AI draft based solely on the input data and requires radiologist verification.\n\n**Limitations & Next Steps**\n* **Disclaimer:** This is a preliminary AI draft and cannot replace clinical diagnosis. \n* **Next Steps:** The radiologist should perform a comprehensive review of the complete MRI study to confirm findings, as AI output is limited to the provided slice flags and input data.",
+    "llm_judge_scores": {
+      "accurate": 5,
+      "complete": 5,
+      "no_invented_findings": 5,
+      "clear": 5,
+      "cautious_wording": 5,
+      "rationale": "The summary perfectly matches the zero-flag input data without adding unverified details and includes appropriate caveats and disclaimers."
+    }
+  }
+]

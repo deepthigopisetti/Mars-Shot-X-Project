@@ -1,0 +1,14 @@
+{
+  "radiologist": {
+    "password": "mri2026",
+    "name": "Dr. Radiologist"
+  },
+  "admin": {
+    "password": "admin123",
+    "name": "Admin Reviewer"
+  },
+  "Deepu Gopisetti": {
+    "password": "123456",
+    "name": "Deepu"
+  }
+}

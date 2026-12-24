@@ -1,0 +1,309 @@
+[
+  {
+    "owner": "radiologist",
+    "case_id": "CASE-20261224-0920",
+    "timestamp": "2026-12-24 09:20:31",
+    "reviewer": "Dr. Radiologist",
+    "status": "Flagged for Senior Review",
+    "total_slices": 1,
+    "flagged_count": 1,
+    "slices": [
+      {
+        "slice_id": 1,
+        "filename": "Tr-pi_0018.jpg",
+        "predicted_class": "pituitary",
+        "confidence": 1.0,
+        "flagged": true
+      }
+    ],
+    "summary": "PRELIMINARY AI SCREENING REPORT\n================================================\nCase ID:          CASE-20261224-0920\nSlices Reviewed:  1\nFlagged Slices:   1 (0 Normal)\nStatus:           Pending Radiologist Verification\n\n1. FLAGGED SLICES SUMMARY\n------------------------------------------------\n- Slice 01 | Flagged | Pituitary  | Confidence: 100.0%\n\n2. PRELIMINARY IMPRESSION\n------------------------------------------------\nAutomated screening flagged 1 of 1 uploaded slices as potentially abnormal (Pituitary). Independent radiologist review is required to verify each flagged slice.\n\n3. LIMITATIONS & NEXT STEPS\n------------------------------------------------\n- Preliminary AI draft based solely on 2D slice classifications and confidence scores; not a clinical diagnosis.\n- No anatomical measurements, localization, or patient history were analyzed.\n- Next Step: Full radiologist review of the imaging study is required before issuing a final report."
+  },
+  {
+    "case_id": "CASE-20261223-2131",
+    "timestamp": "2026-12-23 21:31:34",
+    "reviewer": "Dr. Radiologist",
+    "status": "Flagged for Senior Review",
+    "total_slices": 1,
+    "flagged_count": 1,
+    "slices": [
+      {
+        "slice_id": 1,
+        "filename": "Tr-pi_0016.jpg",
+        "predicted_class": "pituitary",
+        "confidence": 1.0,
+        "flagged": true
+      }
+    ],
+    "summary": "PRELIMINARY AI SCREENING REPORT\n================================================\nCase ID:          CASE-20261223-2130\nSlices Reviewed:  1\nFlagged Slices:   1 (0 Normal)\nStatus:           Pending Radiologist Verification\n\n1. FLAGGED SLICES SUMMARY\n------------------------------------------------\n- Slice 01 | Flagged | Pituitary  | Confidence: 100.0%\n\n2. PRELIMINARY IMPRESSION\n------------------------------------------------\nAutomated screening flagged 1 of 1 uploaded slices as potentially abnormal (Pituitary). Independent radiologist review is required to verify each flagged slice.\n\n3. LIMITATIONS & NEXT STEPS\n------------------------------------------------\n- Preliminary AI draft based solely on 2D slice classifications and confidence scores; not a clinical diagnosis.\n- No anatomical measurements, localization, or patient history were analyzed.\n- Next Step: Full radiologist review of the imaging study is required before issuing a final report."
+  },
+  {
+    "case_id": "CASE-20261223-2120",
+    "timestamp": "2026-12-23 21:20:04",
+    "reviewer": "Dr. Radiologist",
+    "status": "Flagged for Senior Review",
+    "total_slices": 1,
+    "flagged_count": 1,
+    "slices": [
+      {
+        "slice_id": 1,
+        "filename": "Tr-pi_0024.jpg",
+        "predicted_class": "pituitary",
+        "confidence": 1.0,
+        "flagged": true
+      }
+    ],
+    "summary": "PRELIMINARY AI SCREENING REPORT\n================================================\nCase ID:          CASE-20261223-2119\nSlices Reviewed:  1\nFlagged Slices:   1 (0 Normal)\nStatus:           Pending Radiologist Verification\n\n1. FLAGGED SLICES SUMMARY\n------------------------------------------------\n- Slice 01 | Flagged | Pituitary  | Confidence: 100.0%\n\n2. PRELIMINARY IMPRESSION\n------------------------------------------------\nAutomated screening flagged 1 of 1 uploaded slices as potentially abnormal (Pituitary). Independent radiologist review is required to verify each flagged slice.\n\n3. LIMITATIONS & NEXT STEPS\n------------------------------------------------\n- Preliminary AI draft based solely on 2D slice classifications and confidence scores; not a clinical diagnosis.\n- No anatomical measurements, localization, or patient history were analyzed.\n- Next Step: Full radiologist review of the imaging study is required before issuing a final report."
+  },
+  {
+    "case_id": "CASE-20261223-2052",
+    "timestamp": "2026-12-23 20:52:35",
+    "reviewer": "Dr. Radiologist",
+    "status": "Flagged for Senior Review",
+    "total_slices": 3,
+    "flagged_count": 2,
+    "slices": [
+      {
+        "slice_id": 1,
+        "filename": "Tr-no_0010.jpg",
+        "predicted_class": "notumor",
+        "confidence": 0.7225,
+        "flagged": false
+      },
+      {
+        "slice_id": 2,
+        "filename": "Tr-gl_0011.jpg",
+        "predicted_class": "glioma",
+        "confidence": 0.9999,
+        "flagged": true
+      },
+      {
+        "slice_id": 3,
+        "filename": "Tr-me_0142.jpg",
+        "predicted_class": "glioma",
+        "confidence": 0.8387,
+        "flagged": true
+      }
+    ],
+    "summary": "PRELIMINARY AI SCREENING REPORT\n================================================\nCase ID:          CASE-20261223-2052\nSlices Reviewed:  3\nFlagged Slices:   2 (1 Normal)\nStatus:           Pending Radiologist Verification\n\n1. FLAGGED SLICES SUMMARY\n------------------------------------------------\n- Slice 02 | Flagged | Glioma     | Confidence: 100.0%\n- Slice 03 | Flagged | Glioma     | Confidence:  83.9%\n\n2. PRELIMINARY IMPRESSION\n------------------------------------------------\nAutomated screening flagged 2 of 3 uploaded slices as potentially abnormal (Glioma). Independent radiologist review is required to verify each flagged slice.\n\n3. LIMITATIONS & NEXT STEPS\n------------------------------------------------\n- Preliminary AI draft based solely on 2D slice classifications and confidence scores; not a clinical diagnosis.\n- No anatomical measurements, localization, or patient history were analyzed.\n- Next Step: Full radiologist review of the imaging study is required before issuing a final report."
+  },
+  {
+    "case_id": "CASE-20261223-2052",
+    "timestamp": "2026-12-23 20:52:30",
+    "reviewer": "Dr. Radiologist",
+    "status": "Flagged for Senior Review",
+    "total_slices": 3,
+    "flagged_count": 2,
+    "slices": [
+      {
+        "slice_id": 1,
+        "filename": "Tr-no_0010.jpg",
+        "predicted_class": "notumor",
+        "confidence": 0.7225,
+        "flagged": false
+      },
+      {
+        "slice_id": 2,
+        "filename": "Tr-gl_0011.jpg",
+        "predicted_class": "glioma",
+        "confidence": 0.9999,
+        "flagged": true
+      },
+      {
+        "slice_id": 3,
+        "filename": "Tr-me_0142.jpg",
+        "predicted_class": "glioma",
+        "confidence": 0.8387,
+        "flagged": true
+      }
+    ],
+    "summary": "PRELIMINARY AI SCREENING REPORT\n================================================\nCase ID:          CASE-20261223-2052\nSlices Reviewed:  3\nFlagged Slices:   2 (1 Normal)\nStatus:           Pending Radiologist Verification\n\n1. FLAGGED SLICES SUMMARY\n------------------------------------------------\n- Slice 02 | Flagged | Glioma     | Confidence: 100.0%\n- Slice 03 | Flagged | Glioma     | Confidence:  83.9%\n\n2. PRELIMINARY IMPRESSION\n------------------------------------------------\nAutomated screening flagged 2 of 3 uploaded slices as potentially abnormal (Glioma). Independent radiologist review is required to verify each flagged slice.\n\n3. LIMITATIONS & NEXT STEPS\n------------------------------------------------\n- Preliminary AI draft based solely on 2D slice classifications and confidence scores; not a clinical diagnosis.\n- No anatomical measurements, localization, or patient history were analyzed.\n- Next Step: Full radiologist review of the imaging study is required before issuing a final report."
+  },
+  {
+    "case_id": "CASE-20261223-2052",
+    "timestamp": "2026-12-23 20:52:25",
+    "reviewer": "Dr. Radiologist",
+    "status": "Approved & Signed Off",
+    "total_slices": 3,
+    "flagged_count": 2,
+    "slices": [
+      {
+        "slice_id": 1,
+        "filename": "Tr-no_0010.jpg",
+        "predicted_class": "notumor",
+        "confidence": 0.7225,
+        "flagged": false
+      },
+      {
+        "slice_id": 2,
+        "filename": "Tr-gl_0011.jpg",
+        "predicted_class": "glioma",
+        "confidence": 0.9999,
+        "flagged": true
+      },
+      {
+        "slice_id": 3,
+        "filename": "Tr-me_0142.jpg",
+        "predicted_class": "glioma",
+        "confidence": 0.8387,
+        "flagged": true
+      }
+    ],
+    "summary": "PRELIMINARY AI SCREENING REPORT\n================================================\nCase ID:          CASE-20261223-2052\nSlices Reviewed:  3\nFlagged Slices:   2 (1 Normal)\nStatus:           Pending Radiologist Verification\n\n1. FLAGGED SLICES SUMMARY\n------------------------------------------------\n- Slice 02 | Flagged | Glioma     | Confidence: 100.0%\n- Slice 03 | Flagged | Glioma     | Confidence:  83.9%\n\n2. PRELIMINARY IMPRESSION\n------------------------------------------------\nAutomated screening flagged 2 of 3 uploaded slices as potentially abnormal (Glioma). Independent radiologist review is required to verify each flagged slice.\n\n3. LIMITATIONS & NEXT STEPS\n------------------------------------------------\n- Preliminary AI draft based solely on 2D slice classifications and confidence scores; not a clinical diagnosis.\n- No anatomical measurements, localization, or patient history were analyzed.\n- Next Step: Full radiologist review of the imaging study is required before issuing a final report."
+  },
+  {
+    "case_id": "CASE-20261223-2036",
+    "timestamp": "2026-12-23 20:36:27",
+    "reviewer": "Dr. Radiologist",
+    "status": "Approved & Signed Off",
+    "total_slices": 4,
+    "flagged_count": 3,
+    "slices": [
+      {
+        "slice_id": 1,
+        "filename": "Tr-pi_0029.jpg",
+        "predicted_class": "pituitary",
+        "confidence": 0.7131,
+        "flagged": true
+      },
+      {
+        "slice_id": 2,
+        "filename": "Tr-gl_0019.jpg",
+        "predicted_class": "glioma",
+        "confidence": 1.0,
+        "flagged": true
+      },
+      {
+        "slice_id": 3,
+        "filename": "Tr-me_0017.jpg",
+        "predicted_class": "meningioma",
+        "confidence": 0.9929,
+        "flagged": true
+      },
+      {
+        "slice_id": 4,
+        "filename": "Tr-no_0025.jpg",
+        "predicted_class": "notumor",
+        "confidence": 1.0,
+        "flagged": false
+      }
+    ],
+    "summary": "PRELIMINARY AI SCREENING REPORT\n================================================\nCase ID:          CASE-20261223-2030\nSlices Reviewed:  4\nFlagged Slices:   3 (1 Normal)\nStatus:           Pending Radiologist Verification\n\n1. FLAGGED SLICES SUMMARY\n------------------------------------------------\n- Slice 01 | Flagged | Pituitary  | Confidence:  71.3%\n- Slice 02 | Flagged | Glioma     | Confidence: 100.0%\n- Slice 03 | Flagged | Meningioma | Confidence:  99.3%\n\n2. PRELIMINARY IMPRESSION\n------------------------------------------------\nAutomated screening flagged 3 of 4 uploaded slices as potentially abnormal (Glioma, Meningioma, Pituitary). Independent radiologist review is required to verify each flagged slice.\n\n3. LIMITATIONS & NEXT STEPS\n------------------------------------------------\n- Preliminary AI draft based solely on 2D slice classifications and confidence scores; not a clinical diagnosis.\n- No anatomical measurements, localization, or patient history were analyzed.\n- Next Step: Full radiologist review of the imaging study is required before issuing a final report."
+  },
+  {
+    "case_id": "CASE-20261223-2036",
+    "timestamp": "2026-12-23 20:36:22",
+    "reviewer": "Dr. Radiologist",
+    "status": "Flagged for Senior Review",
+    "total_slices": 4,
+    "flagged_count": 3,
+    "slices": [
+      {
+        "slice_id": 1,
+        "filename": "Tr-pi_0029.jpg",
+        "predicted_class": "pituitary",
+        "confidence": 0.7131,
+        "flagged": true
+      },
+      {
+        "slice_id": 2,
+        "filename": "Tr-gl_0019.jpg",
+        "predicted_class": "glioma",
+        "confidence": 1.0,
+        "flagged": true
+      },
+      {
+        "slice_id": 3,
+        "filename": "Tr-me_0017.jpg",
+        "predicted_class": "meningioma",
+        "confidence": 0.9929,
+        "flagged": true
+      },
+      {
+        "slice_id": 4,
+        "filename": "Tr-no_0025.jpg",
+        "predicted_class": "notumor",
+        "confidence": 1.0,
+        "flagged": false
+      }
+    ],
+    "summary": "PRELIMINARY AI SCREENING REPORT\n================================================\nCase ID:          CASE-20261223-2030\nSlices Reviewed:  4\nFlagged Slices:   3 (1 Normal)\nStatus:           Pending Radiologist Verification\n\n1. FLAGGED SLICES SUMMARY\n------------------------------------------------\n- Slice 01 | Flagged | Pituitary  | Confidence:  71.3%\n- Slice 02 | Flagged | Glioma     | Confidence: 100.0%\n- Slice 03 | Flagged | Meningioma | Confidence:  99.3%\n\n2. PRELIMINARY IMPRESSION\n------------------------------------------------\nAutomated screening flagged 3 of 4 uploaded slices as potentially abnormal (Glioma, Meningioma, Pituitary). Independent radiologist review is required to verify each flagged slice.\n\n3. LIMITATIONS & NEXT STEPS\n------------------------------------------------\n- Preliminary AI draft based solely on 2D slice classifications and confidence scores; not a clinical diagnosis.\n- No anatomical measurements, localization, or patient history were analyzed.\n- Next Step: Full radiologist review of the imaging study is required before issuing a final report."
+  },
+  {
+    "case_id": "CASE-20261223-2036",
+    "timestamp": "2026-12-23 20:36:16",
+    "reviewer": "Dr. Radiologist",
+    "status": "Flagged for Senior Review",
+    "total_slices": 4,
+    "flagged_count": 3,
+    "slices": [
+      {
+        "slice_id": 1,
+        "filename": "Tr-pi_0029.jpg",
+        "predicted_class": "pituitary",
+        "confidence": 0.7131,
+        "flagged": true
+      },
+      {
+        "slice_id": 2,
+        "filename": "Tr-gl_0019.jpg",
+        "predicted_class": "glioma",
+        "confidence": 1.0,
+        "flagged": true
+      },
+      {
+        "slice_id": 3,
+        "filename": "Tr-me_0017.jpg",
+        "predicted_class": "meningioma",
+        "confidence": 0.9929,
+        "flagged": true
+      },
+      {
+        "slice_id": 4,
+        "filename": "Tr-no_0025.jpg",
+        "predicted_class": "notumor",
+        "confidence": 1.0,
+        "flagged": false
+      }
+    ],
+    "summary": "PRELIMINARY AI SCREENING REPORT\n================================================\nCase ID:          CASE-20261223-2030\nSlices Reviewed:  4\nFlagged Slices:   3 (1 Normal)\nStatus:           Pending Radiologist Verification\n\n1. FLAGGED SLICES SUMMARY\n------------------------------------------------\n- Slice 01 | Flagged | Pituitary  | Confidence:  71.3%\n- Slice 02 | Flagged | Glioma     | Confidence: 100.0%\n- Slice 03 | Flagged | Meningioma | Confidence:  99.3%\n\n2. PRELIMINARY IMPRESSION\n------------------------------------------------\nAutomated screening flagged 3 of 4 uploaded slices as potentially abnormal (Glioma, Meningioma, Pituitary). Independent radiologist review is required to verify each flagged slice.\n\n3. LIMITATIONS & NEXT STEPS\n------------------------------------------------\n- Preliminary AI draft based solely on 2D slice classifications and confidence scores; not a clinical diagnosis.\n- No anatomical measurements, localization, or patient history were analyzed.\n- Next Step: Full radiologist review of the imaging study is required before issuing a final report."
+  },
+  {
+    "case_id": "CASE-20261223-2036",
+    "timestamp": "2026-12-23 20:36:10",
+    "reviewer": "Dr. Radiologist",
+    "status": "Flagged for Senior Review",
+    "total_slices": 4,
+    "flagged_count": 3,
+    "slices": [
+      {
+        "slice_id": 1,
+        "filename": "Tr-pi_0029.jpg",
+        "predicted_class": "pituitary",
+        "confidence": 0.7131,
+        "flagged": true
+      },
+      {
+        "slice_id": 2,
+        "filename": "Tr-gl_0019.jpg",
+        "predicted_class": "glioma",
+        "confidence": 1.0,
+        "flagged": true
+      },
+      {
+        "slice_id": 3,
+        "filename": "Tr-me_0017.jpg",
+        "predicted_class": "meningioma",
+        "confidence": 0.9929,
+        "flagged": true
+      },
+      {
+        "slice_id": 4,
+        "filename": "Tr-no_0025.jpg",
+        "predicted_class": "notumor",
+        "confidence": 1.0,
+        "flagged": false
+      }
+    ],
+    "summary": "PRELIMINARY AI SCREENING REPORT\n================================================\nCase ID:          CASE-20261223-2030\nSlices Reviewed:  4\nFlagged Slices:   3 (1 Normal)\nStatus:           Pending Radiologist Verification\n\n1. FLAGGED SLICES SUMMARY\n------------------------------------------------\n- Slice 01 | Flagged | Pituitary  | Confidence:  71.3%\n- Slice 02 | Flagged | Glioma     | Confidence: 100.0%\n- Slice 03 | Flagged | Meningioma | Confidence:  99.3%\n\n2. PRELIMINARY IMPRESSION\n------------------------------------------------\nAutomated screening flagged 3 of 4 uploaded slices as potentially abnormal (Glioma, Meningioma, Pituitary). Independent radiologist review is required to verify each flagged slice.\n\n3. LIMITATIONS & NEXT STEPS\n------------------------------------------------\n- Preliminary AI draft based solely on 2D slice classifications and confidence scores; not a clinical diagnosis.\n- No anatomical measurements, localization, or patient history were analyzed.\n- Next Step: Full radiologist review of the imaging study is required before issuing a final report."
+  }
+]
