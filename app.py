@@ -91,11 +91,11 @@ st.markdown(
     }}
 
     /* Brand Logo */
-    .brand-wrap {{ display: flex; align-items: center; gap: 11px; }}
+    .brand-wrap {{ display: flex; align-items: center; gap: 11px; flex-shrink: 0; }}
     .brand-text-col {{ display: flex; flex-direction: column; line-height: 1.15; }}
-    .brand-text {{ font-size: 22px; font-weight: 800; color: #0F172A; letter-spacing: -0.4px; }}
+    .brand-text {{ font-size: 22px; font-weight: 800; color: #0F172A; letter-spacing: -0.4px; white-space: nowrap; }}
     .brand-dot {{ color: #2563EB; }}
-    .brand-sub {{ font-size: 12px; font-weight: 500; color: #64748B; margin-top: 2px; }}
+    .brand-sub {{ font-size: 12px; font-weight: 500; color: #64748B; margin-top: 2px; white-space: nowrap; }}
 
     /* Avatar Circle */
     .avatar-circle {{
@@ -106,12 +106,47 @@ st.markdown(
         box-shadow: 0 4px 10px rgba(37, 99, 235, 0.25);
     }}
 
-    /* Landing Navbar */
-    .landing-nav {{ display: flex; justify-content: space-between; align-items: center; padding: 6px 4px 10px 4px; }}
-    .landing-links {{ display: flex; align-items: center; gap: 20px; }}
-    .landing-link {{ text-decoration: none !important; color: #1E293B !important; font-size: 14px; font-weight: 600; padding: 7px 14px; border-radius: 999px; transition: all 0.15s ease; }}
+    /* Landing Navbar (Desktop + Mobile Responsive) */
+    .landing-nav {{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 6px 4px 10px 4px;
+    }}
+    .landing-links {{
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 10px;
+    }}
+    .landing-link {{
+        text-decoration: none !important;
+        color: #1E293B !important;
+        font-size: 14px;
+        font-weight: 600;
+        padding: 7px 14px;
+        border-radius: 999px;
+        white-space: nowrap;
+        transition: all 0.15s ease;
+    }}
     .landing-link:hover {{ color: #2563EB !important; background: #EFF6FF; }}
-    .landing-link-active {{ background: linear-gradient(135deg, #2563EB 0%, #1D4ED8 100%) !important; color: #FFFFFF !important; box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25); }}
+    .landing-link-active {{
+        background: linear-gradient(135deg, #2563EB 0%, #1D4ED8 100%) !important;
+        color: #FFFFFF !important;
+        box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+    }}
+
+    /* Auth Header (Desktop + Mobile Responsive) */
+    .auth-header {{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 6px 4px 18px 4px;
+    }}
 
     /* Seamless Full-Bleed Blended Hero Background */
     .hero-section-bg {{
@@ -135,6 +170,7 @@ st.markdown(
         background: #EFF6FF; color: #1D4ED8;
         border: 1px solid #BFDBFE; border-radius: 999px;
         padding: 6px 14px; font-size: 13px; font-weight: 600;
+        white-space: nowrap;
     }}
     .auth-left-box {{
         background: linear-gradient(145deg, #EFF6FF 0%, #FFFFFF 58%, #E0ECFF 100%);
@@ -177,10 +213,7 @@ st.markdown(
     }}
     .auth-feature-text {{ font-size: 14px; font-weight: 600; color: #1E293B; }}
 
-    .auth-card-head {{
-        text-align: center;
-        margin: 4px 0 14px 0;
-    }}
+    .auth-card-head {{ text-align: center; margin: 4px 0 14px 0; }}
     .auth-card-title {{ font-size: 22px; font-weight: 800; color: #0F172A; margin: 0; }}
     .auth-card-sub {{ font-size: 13.5px; color: #64748B; margin-top: 3px; }}
 
@@ -193,31 +226,17 @@ st.markdown(
         box-shadow: 0 18px 46px rgba(37, 99, 235, 0.10) !important;
         overflow: hidden !important;
     }}
-    div[data-testid="stVerticalBlockBorderWrapper"] > div {{
-        border: none !important;
-        border-radius: 24px !important;
-    }}
+    div[data-testid="stVerticalBlockBorderWrapper"] > div {{ border: none !important; border-radius: 24px !important; }}
     div[data-testid="stVerticalBlockBorderWrapper"] div[data-testid="stForm"],
-    div[data-testid="stForm"] {{
-        border: none !important;
-        box-shadow: none !important;
-        padding: 6px 0 0 0 !important;
-        background: transparent !important;
-    }}
-    div[data-testid="InputInstructions"] {{
-        display: none !important;
-    }}
+    div[data-testid="stForm"] {{ border: none !important; box-shadow: none !important; padding: 6px 0 0 0 !important; background: transparent !important; }}
+    div[data-testid="InputInstructions"] {{ display: none !important; }}
     div[data-testid="stVerticalBlockBorderWrapper"] div[data-testid="stTextInput"] input {{
-        border-radius: 12px !important;
-        border: 1.5px solid #CBD5E1 !important;
-        background-color: #F8FAFC !important;
-        padding: 0.72rem 1rem !important;
-        font-size: 14.5px !important;
-        color: #0F172A !important;
+        border-radius: 12px !important; border: 1.5px solid #CBD5E1 !important;
+        background-color: #F8FAFC !important; padding: 0.72rem 1rem !important;
+        font-size: 14.5px !important; color: #0F172A !important;
     }}
     div[data-testid="stVerticalBlockBorderWrapper"] div[data-testid="stTextInput"] input:focus {{
-        border-color: #2563EB !important;
-        background-color: #FFFFFF !important;
+        border-color: #2563EB !important; background-color: #FFFFFF !important;
         box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.16) !important;
     }}
 
@@ -232,10 +251,7 @@ st.markdown(
     div[data-testid="stCheckbox"] label span[data-baseweb="checkbox"] > span,
     div[data-testid="stCheckbox"] label div[data-baseweb="checkbox"] > span,
     div[data-testid="stCheckbox"] input:checked + div,
-    div[data-testid="stCheckbox"] input:checked + span {{
-        background-color: #2563EB !important;
-        border-color: #2563EB !important;
-    }}
+    div[data-testid="stCheckbox"] input:checked + span {{ background-color: #2563EB !important; border-color: #2563EB !important; }}
     div[data-testid="stCheckbox"] input[type="checkbox"] {{ accent-color: #2563EB !important; }}
     div[data-testid="stTabs"] [data-baseweb="tab-list"] {{ justify-content: center !important; gap: 36px !important; border-bottom: 1px solid #E2E8F0 !important; margin-bottom: 10px !important; }}
     div[data-testid="stTabs"] button[role="tab"] p {{ font-size: 15.5px !important; font-weight: 700 !important; color: #64748B !important; }}
@@ -249,8 +265,8 @@ st.markdown(
     div[data-testid="stFileUploader"] button {{ background: linear-gradient(135deg, #2563EB 0%, #1D4ED8 100%) !important; color: #FFFFFF !important; border: none !important; border-radius: 999px !important; padding: 0.65rem 2.2rem !important; font-size: 14.5px !important; font-weight: 600 !important; box-shadow: 0 6px 18px rgba(37, 99, 235, 0.30) !important; cursor: pointer !important; }}
 
     /* Status Bar & KPI Cards */
-    .status-bar {{ background: linear-gradient(90deg, #FFFFFF 0%, #F4F8FF 100%); border: 1px solid #DBEAFE; border-radius: 14px; padding: 12px 20px; display: flex; justify-content: space-between; align-items: center; margin: 8px 0 18px 0; box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04); }}
-    .status-left {{ display: flex; align-items: center; gap: 14px; }}
+    .status-bar {{ background: linear-gradient(90deg, #FFFFFF 0%, #F4F8FF 100%); border: 1px solid #DBEAFE; border-radius: 14px; padding: 12px 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin: 8px 0 18px 0; box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04); }}
+    .status-left {{ display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }}
     .pill-ready {{ display: inline-flex; align-items: center; gap: 6px; background-color: #ECFDF5; color: #047857; border: 1px solid #A7F3D0; border-radius: 999px; padding: 4px 12px; font-size: 13px; font-weight: 600; }}
     .pill-ready-dot {{ width: 7px; height: 7px; border-radius: 50%; background-color: #10B981; display: inline-block; }}
     .welcome-text {{ font-size: 15px; font-weight: 700; color: #0F172A; }}
@@ -266,7 +282,7 @@ st.markdown(
     .kpi-value {{ font-size: 32px; font-weight: 800; color: #0F172A; line-height: 1.05; }}
     .kpi-sub {{ font-size: 13px; font-weight: 600; color: #2563EB; }}
 
-    /* Clean Empty State Card (Corner Brain Image Removed) */
+    /* Clean Empty State Card */
     .empty-state-card {{ position: relative; overflow: hidden; background: radial-gradient(circle at 50% 35%, #FFFFFF 0%, #F2F7FF 100%); border: 1.5px dashed #BFDBFE; border-radius: 20px; padding: 48px 28px 66px 28px; text-align: center; margin-top: 6px; box-shadow: 0 6px 24px rgba(37, 99, 235, 0.05); }}
     .empty-title {{ font-size: 22px; font-weight: 800; color: #0F172A; margin: 12px 0 8px 0; letter-spacing: -0.3px; }}
     .empty-desc {{ font-size: 15px; color: #64748B; max-width: 480px; margin: 0 auto 10px auto; line-height: 1.6; }}
@@ -294,6 +310,55 @@ st.markdown(
     .footer-text {{ font-size: 14px; color: #94A3B8; line-height: 1.7; }}
     .footer-bottom {{ border-top: 1px solid #1E293B; margin-top: 24px; padding-top: 16px; font-size: 13px; color: #94A3B8; text-align: center; }}
     .section-divider {{ border-bottom: 1px solid #E2E8F0; margin: 14px 0 18px 0; }}
+
+    /* ==================== MOBILE VIEW RESPONSIVE HEADER & LAYOUT ==================== */
+    @media (max-width: 768px) {{
+        .block-container {{
+            padding-top: 0.7rem !important;
+            padding-left: 1rem !important;
+            padding-right: 1rem !important;
+        }}
+        .brand-text {{ font-size: 19px !important; }}
+        .brand-sub {{ font-size: 11px !important; }}
+        .landing-nav {{
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 10px;
+            padding: 4px 0 8px 0;
+        }}
+        .landing-links {{
+            width: 100%;
+            justify-content: flex-start;
+            gap: 6px;
+        }}
+        .landing-link {{
+            font-size: 12.5px;
+            padding: 5px 10px;
+        }}
+        .auth-header {{
+            justify-content: space-between;
+            gap: 8px;
+            padding: 4px 0 12px 0;
+        }}
+        .auth-top-badge {{
+            font-size: 11.5px;
+            padding: 4px 10px;
+        }}
+        .hero-section-bg {{
+            padding: 28px 20px !important;
+            min-height: auto !important;
+        }}
+        .hero-title {{ font-size: 32px !important; }}
+        .hero-sub {{ font-size: 14.5px !important; }}
+        .auth-left-box {{ padding: 24px 20px !important; }}
+        .auth-hero-title {{ font-size: 32px !important; }}
+        div.stButton > button {{
+            min-height: 36px !important;
+            padding: 0.35rem 0.9rem !important;
+            font-size: 13px !important;
+        }}
+        .dark-footer {{ padding: 28px 20px 18px 20px !important; }}
+    }}
     </style>
     """,
     unsafe_allow_html=True,
@@ -355,14 +420,14 @@ current_username = st.session_state.get("username", "")
 history = load_user_history(current_username)
 initials = get_initials(st.session_state.get("reviewer_name", "DU"))
 
-# -------------------- TOP HORIZONTAL NAVBAR --------------------
+# -------------------- TOP HORIZONTAL NAVBAR (DESKTOP + MOBILE) --------------------
 if view == "Landing":
     nav_left, nav_right = st.columns([6.0, 0.95], gap="small")
     with nav_left:
         st.markdown(
             '<div class="landing-nav">'
             '<div class="brand-wrap">'
-            '<svg width="38" height="38" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">'
+            '<svg width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">'
             '<circle cx="20" cy="20" r="18" fill="#EFF6FF" stroke="#2563EB" stroke-width="2.2"/>'
             '<rect x="17" y="10" width="6" height="20" rx="2" fill="#2563EB"/>'
             '<rect x="10" y="17" width="20" height="6" rx="2" fill="#2563EB"/>'
@@ -391,17 +456,17 @@ if view == "Landing":
 
 elif view == "Auth":
     st.markdown(
-        '<div style="display:flex; justify-content:space-between; align-items:center; padding: 6px 4px 18px 4px;">'
+        '<div class="auth-header">'
         '<div class="brand-wrap">'
-        '<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">'
+        '<svg width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">'
         '<circle cx="20" cy="20" r="18" fill="#EFF6FF" stroke="#2563EB" stroke-width="2.2"/>'
         '<rect x="17" y="10" width="6" height="20" rx="2" fill="#2563EB"/>'
         '<rect x="10" y="17" width="20" height="6" rx="2" fill="#2563EB"/>'
         '</svg>'
-        '<span class="brand-text" style="font-size:23px;">NeuroScan AI<span class="brand-dot">.</span></span>'
+        '<span class="brand-text">NeuroScan AI<span class="brand-dot">.</span></span>'
         '</div>'
         '<div class="auth-top-badge">'
-        '<svg width="15" height="15" viewBox="0 0 24 24" fill="#2563EB" stroke="#2563EB" stroke-width="1">'
+        '<svg width="14" height="14" viewBox="0 0 24 24" fill="#2563EB" stroke="#2563EB" stroke-width="1">'
         '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>'
         '</svg>'
         '<span>Secure • Private • Trusted</span>'
@@ -415,7 +480,7 @@ else:
     with n_logo:
         st.markdown(
             '<div class="brand-wrap">'
-            '<svg width="38" height="38" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">'
+            '<svg width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">'
             '<circle cx="20" cy="20" r="18" fill="#EFF6FF" stroke="#2563EB" stroke-width="2.2"/>'
             '<rect x="17" y="10" width="6" height="20" rx="2" fill="#2563EB"/>'
             '<rect x="10" y="17" width="20" height="6" rx="2" fill="#2563EB"/>'
@@ -428,19 +493,19 @@ else:
             unsafe_allow_html=True,
         )
     with n_home:
-        if st.button("⌂  Home", key="nav_back_home", use_container_width=True):
+        if st.button("⌂ Home", key="nav_back_home", use_container_width=True):
             go("Landing")
     with n_dash:
         if st.session_state["logged_in"]:
-            if st.button("⊞  Dashboard", type="primary" if view == "Dashboard" else "secondary", use_container_width=True):
+            if st.button("⊞ Dashboard", type="primary" if view == "Dashboard" else "secondary", use_container_width=True):
                 go("Dashboard")
     with n_hist:
         if st.session_state["logged_in"]:
-            if st.button("◷  History", type="primary" if view == "History" else "secondary", use_container_width=True):
+            if st.button("◷ History", type="primary" if view == "History" else "secondary", use_container_width=True):
                 go("History")
     with n_cta:
         if st.session_state["logged_in"]:
-            if st.button("↪  Sign Out", use_container_width=True):
+            if st.button("↪ Sign Out", use_container_width=True):
                 st.session_state["logged_in"] = False
                 st.session_state["username"] = ""
                 st.session_state["reviewer_name"] = ""
@@ -487,23 +552,23 @@ if view == "Landing":
         st.markdown('<div class="web-card"><h3>3. Save & Download Report</h3><p>Doctors can change the note if needed, save the report, and download it later anytime from the History page.</p></div>', unsafe_allow_html=True)
 
     st.markdown('<div class="section-divider"></div>', unsafe_allow_html=True)
-    st.markdown('<div id="about" class="page-banner"><h2>About This</h2><p>Why we built this simple helper for Brain MRI checks</p></div>', unsafe_allow_html=True)
+    st.markdown('<div id="about" class="page-banner"><h2>About This App</h2><p>Why we built this simple helper for Brain MRI checks</p></div>', unsafe_allow_html=True)
     a1, a2 = st.columns(2, gap="medium")
     with a1:
-        st.markdown('<div class="web-card"><h3>Why This Helps</h3><p>Checking many brain scan photos takes a lot of time. This puts all photos, warning signs, and simple notes together so doctors can work faster and focus more on helping patients.</p></div><div class="web-card"><h3>Who Can Use It</h3><p>Made for doctors and hospital staff who want a quick, easy first look at brain scan photos before writing the final report.</p></div>', unsafe_allow_html=True)
+        st.markdown('<div class="web-card"><h3>Why This App Helps</h3><p>Checking many brain scan photos takes a lot of time. This app puts all photos, warning signs, and simple notes together so doctors can work faster and focus more on helping patients.</p></div><div class="web-card"><h3>Who Can Use It</h3><p>Made for doctors and hospital staff who want a quick, easy first look at brain scan photos before writing the final report.</p></div>', unsafe_allow_html=True)
     with a2:
-        st.markdown('<div class="web-card"><h3>Doctors Decide Everything</h3><p>Every note written by this is only a <strong>first draft</strong>. Doctors always check the photos, edit the note if they want, and give the final approval.</p></div><div class="web-card"><h3>Easy Saved Records</h3><p>All checked cases are kept neatly in <strong>History</strong> with the Case ID, date, doctor name, and scan photos list—ready to download anytime.</p></div>', unsafe_allow_html=True)
+        st.markdown('<div class="web-card"><h3>Doctors Decide Everything</h3><p>Every note written by this app is only a <strong>first draft</strong>. Doctors always check the photos, edit the note if they want, and give the final approval.</p></div><div class="web-card"><h3>Easy Saved Records</h3><p>All checked cases are kept neatly in <strong>History</strong> with the Case ID, date, doctor name, and scan photos list—ready to download anytime.</p></div>', unsafe_allow_html=True)
 
     st.markdown('<div class="section-divider"></div>', unsafe_allow_html=True)
-    st.markdown('<div id="features" class="page-banner"><h2>Key Features & Safety Limits</h2><p>Important limits so this is always used safely</p></div>', unsafe_allow_html=True)
+    st.markdown('<div id="features" class="page-banner"><h2>Key Features & Safety Limits</h2><p>Important limits so this app is always used safely</p></div>', unsafe_allow_html=True)
     l1, l2 = st.columns(2, gap="medium")
     with l1:
-        st.markdown('<div class="web-card"><h3>1. Helper Only, Not Final Result</h3><p>This only helps doctors look at scans faster. It does <strong>not</strong> give a final health answer and cannot replace a real doctor.</p></div><div class="web-card"><h3>2. Checks Only the Photo</h3><p>The app only sees the uploaded scan photo. It does not know the patient\'s past health, pain, or other test reports.</p></div>', unsafe_allow_html=True)
+        st.markdown('<div class="web-card"><h3>1. Helper Only, Not Final Result</h3><p>This app only helps doctors look at scans faster. It does <strong>not</strong> give a final health answer and cannot replace a real doctor.</p></div><div class="web-card"><h3>2. Checks Only the Photo</h3><p>The app only sees the uploaded scan photo. It does not know the patient\'s past health, pain, or other test reports.</p></div>', unsafe_allow_html=True)
     with l2:
         st.markdown('<div class="web-card"><h3>3. Does Not Measure Size</h3><p>It only tells what type a scan might look like. It does not measure size or mark the exact spot on the brain.</p></div><div class="web-card"><h3>4. Always Ask a Doctor</h3><p>A trained doctor must always check every flagged photo and note before starting any treatment.</p></div>', unsafe_allow_html=True)
 
 
-# ==================== LOGIN / SIGN UP VIEW (CLEAN ROUNDED CARD, NO GOOGLE) ====================
+# ==================== LOGIN / SIGN UP VIEW ====================
 elif view == "Auth":
     st.markdown("<div style='height:14px;'></div>", unsafe_allow_html=True)
     left_auth, _, right_auth = st.columns([1.18, 0.10, 1.02], gap="large")
@@ -603,7 +668,6 @@ elif view == "Dashboard":
         st.stop()
 
     bottom_key = f"uploader_bottom_{current_username}"
-
     active_items = load_active_uploads(current_username)
 
     results = []
